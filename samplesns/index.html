@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SNS投稿画像ポートフォリオ</title>
+  <style>
+    body {
+      font-family: 'Noto Sans JP', sans-serif;
+      background-color: #f9f9f9;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .container {
+      max-width: 720px; /* コンパクト化 */
+      width: 100%;
+      padding: 20px;
+      box-sizing: border-box;
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 20px;
+      font-size: 28px;
+    }
+
+    p.intro {
+      text-align: center;
+      margin-bottom: 30px;
+      font-size: 14px;
+      color: #555;
+    }
+
+    .image-box {
+      margin-bottom: 30px;
+      text-align: center;
+      position: relative;
+    }
+
+    .image-box img {
+      width: 100%;
+      height: auto;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .image-box img:hover {
+      transform: scale(1.03); /* 少し控えめ */
+      box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+    }
+
+    .caption {
+      margin-top: 8px;
+      font-size: 14px;
+      color: #333;
+    }
+
+    .detail {
+      font-size: 12px;
+      color: #555;
+      margin-top: 4px;
+      text-align: left;
+    }
+
+    /* レスポンシブ対応 */
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 22px;
+      }
+      p.intro {
+        font-size: 12px;
+      }
+      .caption, .detail {
+        font-size: 12px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>セラム SNS投稿デザイン集</h1>
+    <p class="intro">1080×1080pxの投稿画像をまとめました。ブランド世界観を意識して制作。</p>
+    
+    <div class="image-box">
+      <img src="image/announce.png" alt="announce">
+      <div class="caption">Announce</div>
+      <div class="detail">
+        制作意図：新商品の情報を直感的に伝え、目を引くデザイン<br>
+        使用ツール：Photoshop、ChatGPT、Gemini<br>
+        担当部分：デザイン全体、キャッチコピー構成
+      </div>
+    </div>
+
+    <div class="image-box">
+      <img src="image/ba.png" alt="ba">
+      <div class="caption">BA（ビフォー・アフター）</div>
+      <div class="detail">
+        制作意図：使用前・使用後の変化を視覚的に伝え、製品効果を分かりやすく表現<br>
+        使用ツール：Photoshop、ChatGPT、Gemini<br>
+        担当部分：デザイン全体、構成
+      </div>
+    </div>
+
+    <div class="image-box">
+      <img src="image/guide.png" alt="guide">
+      <div class="caption">Guide</div>
+      <div class="detail">
+        制作意図：セラムの使用方法を3ステップで分かりやすく表現<br>
+        使用ツール：Photoshop、ChatGPT、Gemini<br>
+        担当部分：デザイン全体、文章構成
+      </div>
+    </div>
+
+    <div class="image-box">
+      <img src="image/world.png" alt="world">
+      <div class="caption">World</div>
+      <div class="detail">
+        制作意図：ブランドの世界観を表現し、視覚的に印象付ける<br>
+        使用ツール：Photoshop、ChatGPT、Gemini<br>
+        担当部分：デザイン全体
+      </div>
+    </div>
+
+  </div>
+</body>
+</html>
